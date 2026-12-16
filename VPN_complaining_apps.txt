@@ -1,0 +1,6 @@
+ru.sberbankmobile
+ru.oneme.app
+ru.alfadirect.app
+com.idamob.tinkoff.android
+ru.tinkoff.investing
+ru.nspk.mirpay
